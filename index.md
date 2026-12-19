@@ -66,7 +66,7 @@ Android の自動バックアップには、これらのデータを含めてい
 
 ## 9. お問い合わせ
 
-開発者：おばけ
+開発者：おばけこわくない
 メール：sasanqua1993@gmail.com
 
 ---
@@ -137,5 +137,5 @@ This policy may be updated when the app's features change. When it is updated, t
 
 ## 9. Contact
 
-Developer: Obake
+Developer: Obake-kowakunai
 Email: sasanqua1993@gmail.com
