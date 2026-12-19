@@ -4,7 +4,7 @@
 
 [English version is below.](#ougi-privacy-policy)
 
-Ougi（以下「本アプリ」）は、おばけ（以下「開発者」）が個人で開発している Android 向けのウェブブラウザです。このページでは、本アプリがどのような情報を扱い、どこへ送るのかを説明します。
+Ougi（以下「本アプリ」）は、おばけこわくない（以下「開発者」）が個人で開発している Android 向けのウェブブラウザです。このページでは、本アプリがどのような情報を扱い、どこへ送るのかを説明します。
 
 ## 1. 開発者は、あなたの情報を集めません
 
@@ -75,7 +75,7 @@ Android の自動バックアップには、これらのデータを含めてい
 
 Last updated: December 19, 2026
 
-Ougi ("the app") is an Android web browser developed independently by Obake ("the developer"). This page explains what information the app handles and where it is sent.
+Ougi ("the app") is an Android web browser developed independently by Obake-kowakunai("the developer"). This page explains what information the app handles and where it is sent.
 
 ## 1. The developer does not collect your information
 
