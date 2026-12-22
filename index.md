@@ -1,6 +1,6 @@
 # Ougi プライバシーポリシー
 
-最終更新日：2026年12月19日
+最終更新日：2026年12月22日
 
 [English version is below.](#ougi-privacy-policy)
 
@@ -67,13 +67,13 @@ Android の自動バックアップには、これらのデータを含めてい
 ## 9. お問い合わせ
 
 開発者：おばけこわくない
-メール：sasanqua1993@gmail.com
+メール：ougi.browser@gmail.com
 
 ---
 
 # Ougi Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 22, 2026
 
 Ougi ("the app") is an Android web browser developed independently by Obake-kowakunai("the developer"). This page explains what information the app handles and where it is sent.
 
@@ -138,4 +138,4 @@ This policy may be updated when the app's features change. When it is updated, t
 ## 9. Contact
 
 Developer: Obake-kowakunai
-Email: sasanqua1993@gmail.com
+Email: ougi.browser@gmail.com
