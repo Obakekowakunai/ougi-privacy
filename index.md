@@ -1,6 +1,6 @@
 # Ougi プライバシーポリシー
 
-最終更新日：2026年12月22日
+最終更新日：2026年12月27日
 
 [English version is below.](#ougi-privacy-policy)
 
@@ -15,7 +15,7 @@ Ougi（以下「本アプリ」）は、おばけこわくない（以下「開�
 次のデータは、あなたの端末の中だけに保存され、開発者には送られません。
 
 - ブックマーク、履歴、メモ、開いているタブ、スピードダイヤル
-- 設定
+- 設定と、操作の記録（扇を開いた回数など。設定から止める・消すことができます）
 - サイトのアイコン（ファビコン）
 
 これらは、アプリを削除するか、アプリの設定から消すことで削除できます。「このサイトのデータを消す」を使うと、開いているサイトの Cookie と保存データだけを消せます。
@@ -73,7 +73,7 @@ Android の自動バックアップには、これらのデータを含めてい
 
 # Ougi Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 27, 2026
 
 Ougi ("the app") is an Android web browser developed independently by Obake-kowakunai("the developer"). This page explains what information the app handles and where it is sent.
 
@@ -86,7 +86,7 @@ The app has no servers run by the developer. There are no accounts, no analytics
 The following data is stored only on your device and is never sent to the developer:
 
 - Bookmarks, history, notes, open tabs, and speed dial
-- Settings
+- Settings and usage stats (such as how often you open the fan; you can stop or clear them in Settings)
 - Site icons (favicons)
 
 You can delete this data by uninstalling the app or clearing it in the app's settings. "Clear this site's data" removes cookies and saved data for the current site only.
