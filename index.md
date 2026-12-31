@@ -42,6 +42,11 @@ Android の自動バックアップには、これらのデータを含めてい
 - 履歴、メモ、タブ、パスワード、設定は同期しません。
 - 設定の「Google ドライブと同期」から、いつでも同期をやめられます。やめると、本アプリへの許可も取り消します。ドライブに残ったデータは、Google ドライブの設定（アプリの管理）から消せます。
 
+### 同期したデータの削除と保存期間
+
+- **同期したデータの削除**：本アプリの設定の「Google ドライブと同期」→「同期をやめる」を押してから、パソコンで Google ドライブを開き、「設定」→「アプリの管理」→「Ougi」の「オプション」→「アプリデータを削除」を選ぶと、Google ドライブに保存したブックマーク、フォルダの名前、フォルダのアイコンと色がすべて消えます。
+- **保存期間**：Google ドライブに保存したデータは、あなたが上の方法で消すまで残ります。端末の中のデータは、アプリを削除するか、アプリの設定から消すまで残ります。開発者のもとには、どのデータも保存されません。
+
 ## 4. シークレットタブ
 
 シークレットタブの Cookie、ログイン状態、サイトのデータは、通常のタブとは別に保存されます。最後のシークレットタブを閉じたとき、または次にアプリを起動したときに消去されます。シークレットタブで見たページは、履歴に残りません。
@@ -137,6 +142,11 @@ If you turn on "Sync with Google Drive", your bookmarks, folder names, and folde
 - The email address of the synced account is stored on your device only, so the settings can show which account is connected.
 - History, notes, tabs, passwords, and settings are not synced.
 - You can stop syncing at any time from "Sync with Google Drive" in settings. Stopping also revokes the app's permission. You can delete the data left in your Drive from Google Drive's settings (Manage apps).
+
+### Deleting synced data and retention
+
+- **Deleting synced data**: In the app, open "Sync with Google Drive" in settings and tap "Stop syncing". Then open Google Drive on a computer, go to Settings > Manage apps, find "Ougi", and choose Options > Delete hidden app data. This deletes all bookmarks, folder names, and folder icons and colors saved in your Google Drive.
+- **Retention**: Data saved in your Google Drive stays there until you delete it as described above. Data on your device stays until you uninstall the app or clear it in the app's settings. No data is stored by the developer.
 
 ## 4. Incognito tabs
 
