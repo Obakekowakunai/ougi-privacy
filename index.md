@@ -1,6 +1,6 @@
 # Ougi プライバシーポリシー
 
-最終更新日：2026年12月29日
+最終更新日：2026年12月31日
 
 [English version is below.](#ougi-privacy-policy)
 
@@ -15,14 +15,28 @@ Ougi（以下「本アプリ」）は、おばけこわくない（以下「開�
 次のデータは、あなたの端末の中だけに保存され、開発者には送られません。
 
 - ブックマーク（「あとで読む」を含む）、履歴、メモ、開いているタブ、スピードダイヤル
-- 設定と、操作の記録（扇を開いた回数など。設定から止める・消すことができます）
+- タブとブックマークのプレビューに使う、ページの縮小画像（シークレットタブの分は残しません）
+- 設定
 - サイトのアイコン（ファビコン）
+
+ブックマークは、あなたが「Google ドライブと同期」をオンにしたときだけ、あなた自身の Google ドライブにも保存されます（下の「Google ドライブとの同期」を参照）。読書モードのふりがなや「読み方」は、アプリに入っている辞書で、端末の中だけで調べます。
 
 これらは、アプリを削除するか、アプリの設定から消すことで削除できます。「このサイトのデータを消す」を使うと、開いているサイトの Cookie と保存データだけを消せます。
 
 ### バックアップ
 
-Android の自動バックアップには、これらのデータを含めていません。ただし、あなたが本アプリのバックアップ機能で作ったバックアップファイルには、ブックマーク、履歴、メモ、スピードダイヤル、設定、操作の記録が含まれます（開いているタブとサイトのアイコンは含まれません）。バックアップファイルを人に渡したり、共有したりするときは注意してください。
+Android の自動バックアップには、これらのデータを含めていません。ただし、あなたが本アプリのバックアップ機能で作ったバックアップファイルには、ブックマーク、履歴、メモ、スピードダイヤル、設定が含まれます（開いているタブ、縮小画像、サイトのアイコンは含まれません）。バックアップファイルを人に渡したり、共有したりするときは注意してください。
+
+### Google ドライブとの同期
+
+「Google ドライブと同期」をオンにすると、ブックマーク、フォルダの名前、フォルダのアイコンと色を、あなたの Google ドライブの中の、本アプリ専用の場所（アプリ データ フォルダ）に保存し、同じ Google アカウントでつないだほかの端末の本アプリと合わせます。
+
+- この機能は、はじめはオフです。オンにするときに、Google アカウントを選び、許可を与える画面が出ます。
+- 本アプリが使う許可は、この専用の場所の読み書きだけです。あなたの Google ドライブにあるほかのファイルを見ることはできません。
+- 保存先はあなたの Google ドライブなので、開発者がこのデータを見ることはありません。
+- 同期しているアカウントのメールアドレスは、どのアカウントでつないだかを設定に表示するためだけに、端末の中に保存します。
+- 履歴、メモ、タブ、パスワード、設定は同期しません。
+- 設定の「Google ドライブと同期」から、いつでも同期をやめられます。やめると、本アプリへの許可も取り消します。ドライブに残ったデータは、Google ドライブの設定（アプリの管理）から消せます。
 
 ### パスワード
 
@@ -37,10 +51,11 @@ Android の自動バックアップには、これらのデータを含めてい
 あなたが開いたウェブサイトとの通信のほかに、本アプリは次の場面でだけ外部と通信します。
 
 1. **検索エンジン**：検索したときに、検索した言葉を、あなたが選んだ検索エンジンに送ります。検索候補の表示がオンのときは、入力中の文字も送ります（シークレットタブでは送りません）。
-2. **Google セーフ ブラウジング**：危険なページ（詐欺サイトやウイルスを配るサイト）を開こうとしていないかを確かめるため、Android の WebView の仕組みを通じて Google に問い合わせます。この機能はオフにできません。
+2. **Google セーフ ブラウジング**：危険なページ（詐欺サイトやウイルスを配るサイト）を開こうとしていないかを確かめるため、Android の WebView の仕組みを通じて Google に問い合わせます。アドレスをそのまま送るのではなく、主にアドレスから作った短い符号で確かめます。本アプリは、あなたを守るためこの機能を常にオンにしており、設定でオフにはできません。
 3. **Google のサイトアイコン配信**：ブックマークやスピードダイヤルに登録したサイトのアイコンを取得するため、そのサイトのドメイン名（例：example.com）を、サイトごとに一度だけ Google に送ります。この機能は設定でオフにできます。
 4. **Google 翻訳**：あなたがページの翻訳を選んだときだけ、そのページのアドレスを Google に送り、Google 翻訳で開きます。
-5. **広告ブロックのリスト更新**：広告ブロックがオンのとき、AdAway が公開しているリストを、週に1回ほど自動でダウンロードします。設定から手動で更新したときも同じです。このとき、個人を特定する情報は送りません。
+5. **広告ブロックのリスト更新**：広告ブロックがオンのとき、AdAway が公開しているリストを adaway.org から、週に1回ほど自動でダウンロードします。設定から手動で更新したときも同じです。リストを受け取るだけで、あなたに関する情報は送りません。
+6. **Google ドライブ**：「Google ドライブと同期」をオンにしているときだけ、ブックマークを変えた少しあとと、アプリを開いたときに、あなたの Google ドライブの本アプリ専用の場所と、ブックマークをやり取りします（上の「Google ドライブとの同期」を参照）。
 
 ### IP アドレスについて
 
@@ -83,7 +98,7 @@ Android の自動バックアップには、これらのデータを含めてい
 
 # Ougi Privacy Policy
 
-Last updated: December 29, 2026
+Last updated: December 31, 2026
 
 Ougi ("the app") is an Android web browser developed independently by Obake-kowakunai ("the developer"). This page explains what information the app handles and where it is sent.
 
@@ -96,14 +111,28 @@ The app has no servers run by the developer. There are no accounts, no analytics
 The following data is stored only on your device and is never sent to the developer:
 
 - Bookmarks (including Read later), history, notes, open tabs, and speed dial
-- Settings and usage stats (such as how often you open the fan; you can stop or clear them in Settings)
+- Small page thumbnails used for tab and bookmark previews (none are kept for incognito tabs)
+- Settings
 - Site icons (favicons)
+
+Bookmarks are also saved to your own Google Drive only if you turn on "Sync with Google Drive" (see "Sync with Google Drive" below). Furigana and "Reading" in reader mode are looked up on your device, using a dictionary included in the app.
 
 You can delete this data by uninstalling the app or clearing it in the app's settings. "Clear this site's data" removes cookies and saved data for the current site only.
 
 ### Backups
 
-Android's automatic backup does not include this data. However, a backup file you create with the app's backup feature includes your bookmarks, history, notes, speed dial, settings, and usage stats (but not open tabs or site icons). Please be careful when sharing a backup file with others.
+Android's automatic backup does not include this data. However, a backup file you create with the app's backup feature includes your bookmarks, history, notes, speed dial, and settings (but not open tabs, thumbnails, or site icons). Please be careful when sharing a backup file with others.
+
+### Sync with Google Drive
+
+If you turn on "Sync with Google Drive", your bookmarks, folder names, and folder icons and colors are saved in a private area of your Google Drive reserved for the app (the app data folder), and kept in step with the app on your other devices connected to the same Google account.
+
+- This feature is off by default. When you turn it on, you choose a Google account and grant permission.
+- The only permission the app uses is reading and writing this reserved area. It cannot see any other files in your Google Drive.
+- The data is stored in your Google Drive, so the developer never sees it.
+- The email address of the synced account is stored on your device only, so the settings can show which account is connected.
+- History, notes, tabs, passwords, and settings are not synced.
+- You can stop syncing at any time from "Sync with Google Drive" in settings. Stopping also revokes the app's permission. You can delete the data left in your Drive from Google Drive's settings (Manage apps).
 
 ### Passwords
 
@@ -118,10 +147,11 @@ Cookies, sign-ins, and site data in incognito tabs are kept separately from norm
 Besides the websites you open, the app connects to outside services only in these cases:
 
 1. **Search engine**: When you search, your search terms are sent to the search engine you chose. If search suggestions are on, the text you type is also sent (never from incognito tabs).
-2. **Google Safe Browsing**: To check whether a page is dangerous (such as a scam or malware site), Android's WebView checks with Google. This cannot be turned off.
+2. **Google Safe Browsing**: To check whether a page is dangerous (such as a scam or malware site), Android's WebView checks with Google, mostly using a short code made from the address rather than the address itself. The app always keeps this on to protect you, and there is no setting to turn it off.
 3. **Google's site icon service**: To get the icon of a site you added to bookmarks or speed dial, the site's domain name (for example, example.com) is sent to Google, once per site. You can turn this off in settings.
 4. **Google Translate**: Only when you choose to translate a page, that page's address is sent to Google and the page is opened through Google Translate.
-5. **Ad block list updates**: While ad blocking is on, the app automatically downloads the public list provided by AdAway about once a week. It also does so when you update the list yourself in settings. No personally identifiable information is sent.
+5. **Ad block list updates**: While ad blocking is on, the app automatically downloads the public list provided by AdAway from adaway.org about once a week. It also does so when you update the list yourself in settings. The app only receives the list and sends no information about you.
+6. **Google Drive**: Only while "Sync with Google Drive" is on, the app exchanges your bookmarks with its reserved area in your Google Drive shortly after you change bookmarks and when you open the app (see "Sync with Google Drive" above).
 
 ### About IP addresses
 
